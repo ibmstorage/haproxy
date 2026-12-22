@@ -12,6 +12,8 @@ arches:
 
 packages:
   - haproxy-3.0.5
+  - systemd
+  - rpm-libs
   - name: qatengine
     arches:
       only: x86_64
