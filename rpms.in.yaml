@@ -17,4 +17,4 @@ packages:
       only: x86_64
 
 reinstallPackages:
-  - '*'
+  - rpm-libs
