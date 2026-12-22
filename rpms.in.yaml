@@ -15,3 +15,6 @@ packages:
   - name: qatengine
     arches:
       only: x86_64
+
+reinstallPackages:
+  - '*'
